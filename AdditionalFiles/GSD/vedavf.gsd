@@ -1,0 +1,199 @@
+;======================================================
+; GSD file for ACDP02
+; Auto_Baud_Supp,12Mbit/s
+; Date : 2022.07.21
+; File : VEDAVF.GSD
+; Revision: V0.3
+;======================================================
+#Profibus_DP
+;User-Parameter-Definition
+
+;Unit-Definition-List:
+GSD_Revision=1
+Vendor_Name="VEDA"
+Model_Name="VEDAVF"                 
+Revision="V0.3"   
+Ident_Number=0x0806
+Protocol_Ident=0
+Station_Type=0
+Hardware_Release="HW V0.1"
+Software_Release="SW V0.1"
+
+9.6_supp=1
+19.2_supp=1
+45.45_supp=1
+93.75_supp=1
+187.5_supp=1
+500_supp=1
+1.5M_supp=1
+3M_supp=1
+6M_supp=1
+12M_supp=1
+
+MaxTsdr_9.6=60             
+MaxTsdr_19.2=60             
+MaxTsdr_45.45=60               
+MaxTsdr_93.75=60                 
+MaxTsdr_187.5=60                             
+MaxTsdr_500=100                  
+MaxTsdr_1.5M=150                 
+MaxTsdr_3M=250                   
+MaxTsdr_6M=450                    
+MaxTsdr_12M=800                     
+
+Redundancy=0
+Repeater_Ctrl_Sig=2
+24V_Pins=0
+
+Implementation_Type="SPC3"
+Bitmap_Device="VEDAVF"
+
+Freeze_Mode_supp=1
+Sync_Mode_supp=1
+Auto_Baud_supp=1
+Set_Slave_Add_supp=0
+Fail_Safe=0
+
+Min_Slave_Intervall=6
+Max_Diag_Data_Len=6
+Modul_Offset=0
+Slave_Family=1@VEDAVF
+Modular_Station=1
+Max_Module=1                                    
+Max_Input_Len=224
+Max_Output_Len=224
+Max_Data_Len=448
+User_Prm_Data_Len=5
+Max_User_Prm_Data_Len=120
+
+
+Module = "PPO-01" 0xF3, 0xF1		
+1
+EndModule
+
+Module = "PPO-02" 0xF3, 0xF5
+2
+EndModule
+
+;Module 'PPO-03'
+Module = "PPO-03" 0x00,0xF1	    
+3
+EndModule
+
+;Module 'PPO-04'
+Module = "PPO-04" 0x00,0xF5
+4
+EndModule
+
+
+;Module 'PPO-05'
+Module = "PPO-05" 0xF3, 0xF9
+5
+EndModule
+
+ExtUserPrmData = 3 "PZD3(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 4 "PZD4(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 5 "PZD5(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 6 "PZD6(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 7 "PZD7(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 8 "PZD8(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 9 "PZD9(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 10 "PZD10(master->slave)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+
+ExtUserPrmData = 11 "PZD3(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 12 "PZD4(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 13 "PZD5(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 14 "PZD6(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 15 "PZD7(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 16 "PZD8(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 17 "PZD9(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+ExtUserPrmData = 18 "PZD10(slave->master)"
+Unsigned16 0x0000 0-65535
+EndExtUserPrmData
+
+Ext_User_Prm_Data_Ref(0)=3
+Ext_User_Prm_Data_Ref(2)=4
+Ext_User_Prm_Data_Ref(4)=5
+Ext_User_Prm_Data_Ref(6)=6
+Ext_User_Prm_Data_Ref(8)=7
+Ext_User_Prm_Data_Ref(10)=8
+Ext_User_Prm_Data_Ref(12)=9
+Ext_User_Prm_Data_Ref(14)=10
+
+Ext_User_Prm_Data_Ref(16)=11
+Ext_User_Prm_Data_Ref(18)=12
+Ext_User_Prm_Data_Ref(20)=13
+Ext_User_Prm_Data_Ref(22)=14
+Ext_User_Prm_Data_Ref(24)=15
+Ext_User_Prm_Data_Ref(26)=16
+Ext_User_Prm_Data_Ref(28)=17
+Ext_User_Prm_Data_Ref(30)=18
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
